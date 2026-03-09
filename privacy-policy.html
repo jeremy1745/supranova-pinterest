@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Supranova</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Source+Serif+4:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --ink: #1a1a1a;
+      --muted: #5a5a5a;
+      --rule: #d4c9b8;
+      --bg: #faf8f4;
+      --accent: #b84c2a;
+      --paper: #ffffff;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Source Serif 4', Georgia, serif;
+      font-weight: 300;
+      font-size: 17px;
+      line-height: 1.8;
+      min-height: 100vh;
+      padding: 0 1.5rem;
+    }
+
+    .page {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 80px 0 120px;
+    }
+
+    /* Header */
+    .header {
+      border-top: 3px solid var(--ink);
+      border-bottom: 1px solid var(--rule);
+      padding: 32px 0 28px;
+      margin-bottom: 56px;
+      position: relative;
+    }
+
+    .header::after {
+      content: '';
+      display: block;
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 100%;
+      height: 1px;
+      background: var(--rule);
+    }
+
+    .eyebrow {
+      font-family: 'Source Serif 4', serif;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(2rem, 5vw, 2.8rem);
+      font-weight: 600;
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+      margin-bottom: 18px;
+    }
+
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      font-style: italic;
+    }
+
+    /* Sections */
+    section {
+      margin-bottom: 44px;
+      padding-bottom: 44px;
+      border-bottom: 1px solid var(--rule);
+      opacity: 0;
+      transform: translateY(16px);
+      animation: fadeUp 0.5s ease forwards;
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+    }
+
+    section:nth-child(1)  { animation-delay: 0.05s; }
+    section:nth-child(2)  { animation-delay: 0.10s; }
+    section:nth-child(3)  { animation-delay: 0.15s; }
+    section:nth-child(4)  { animation-delay: 0.20s; }
+    section:nth-child(5)  { animation-delay: 0.25s; }
+    section:nth-child(6)  { animation-delay: 0.30s; }
+    section:nth-child(7)  { animation-delay: 0.35s; }
+    section:nth-child(8)  { animation-delay: 0.40s; }
+
+    @keyframes fadeUp {
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    h2::before {
+      content: '';
+      display: inline-block;
+      width: 20px;
+      height: 2px;
+      background: var(--accent);
+      flex-shrink: 0;
+    }
+
+    p {
+      color: #2e2e2e;
+      font-size: 16px;
+    }
+
+    /* Contact */
+    .contact-link {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.2s;
+    }
+    .contact-link:hover {
+      border-color: var(--accent);
+    }
+
+    /* Footer */
+    .footer {
+      margin-top: 60px;
+      padding-top: 28px;
+      border-top: 1px solid var(--rule);
+      font-size: 12px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .footer-mark {
+      font-family: 'Playfair Display', serif;
+      font-size: 14px;
+      color: var(--ink);
+    }
+
+    @media (max-width: 480px) {
+      .page { padding: 48px 0 80px; }
+      h1 { font-size: 1.8rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+
+    <header class="header">
+      <p class="eyebrow">Legal Document</p>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Supranova &nbsp;·&nbsp; Last updated: March 9, 2026</p>
+    </header>
+
+    <main>
+
+      <section>
+        <h2>Overview</h2>
+        <p>This privacy policy describes how Supranova ("the App") handles information in connection with its Pinterest integration. This App connects to Pinterest for the purpose of automating content scheduling and pin management on behalf of Supranova.</p>
+      </section>
+
+      <section>
+        <h2>Data Collection</h2>
+        <p>The App does not collect, store, or transmit personal data from any users. No analytics, tracking, or logging of user behavior occurs. The App interacts solely with Pinterest's official API on behalf of the account owner.</p>
+      </section>
+
+      <section>
+        <h2>Data Use</h2>
+        <p>Any data accessed through the Pinterest API — such as board names, pin content, or account information — is used exclusively to perform the requested actions (creating, scheduling, or managing pins and boards) and is not stored beyond the scope of the immediate task.</p>
+      </section>
+
+      <section>
+        <h2>Data Sharing</h2>
+        <p>No data is shared with any third parties. All processing occurs locally on the account owner's personal device.</p>
+      </section>
+
+      <section>
+        <h2>Third-Party Services</h2>
+        <p>This App uses the Pinterest API in accordance with Pinterest's Developer Terms of Service. No other third-party services receive data from this App.</p>
+      </section>
+
+      <section>
+        <h2>Security</h2>
+        <p>All API credentials are stored locally and are never transmitted to or stored on external servers.</p>
+      </section>
+
+      <section>
+        <h2>Contact</h2>
+        <p>For any questions about this privacy policy, contact: <a class="contact-link" href="mailto:jeremy@thepihls.org">jeremy@thepihls.org</a></p>
+      </section>
+
+      <section>
+        <h2>Changes to This Policy</h2>
+        <p>This policy may be updated periodically. Continued use of the App following any changes constitutes acceptance of the updated policy.</p>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      <span class="foot
